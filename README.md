@@ -7,13 +7,6 @@
 
 This lab demonstrates **Data Version Control (DVC)** for versioning ML datasets using **Google Cloud Storage (GCS)** as remote storage.
 
-## Modifications from Original Lab
-
-| Original Lab | This Lab |
-|--------------|----------|
-| Credit Card dataset (CC_GENERAL.csv) | **Online Shoppers Intent** dataset |
-| Basic setup | **Full GCS bucket + service account setup** |
-| Single version | **Multiple versions + rollback demo** |
 
 ## Dataset
 
