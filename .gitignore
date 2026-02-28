@@ -1,0 +1,19 @@
+# GCP credentials (NEVER commit this!)
+gcp-key.json
+*.json
+
+# Data files (tracked by DVC)
+/data/online_shoppers.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
