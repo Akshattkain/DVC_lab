@@ -1,0 +1,5 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = gs://mlops-dvc-akshatt-2026
+    credentialpath = ../gcp-key.json
